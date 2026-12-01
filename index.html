@@ -1,0 +1,337 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Sorry Jannnnnn! 💗</title>
+<style>
+*{box-sizing:border-box}
+body{
+ margin:0;
+ font-family:'Trebuchet MS',sans-serif;
+ background:linear-gradient(135deg,#ffe0ec,#f9e2ff,#fff0f5);
+ color:#9b4773;
+ text-align:center;
+ overflow-x:hidden;
+}
+.page{
+ display:none;
+ min-height:100vh;
+ padding:25px 15px;
+ align-items:center;
+ justify-content:center;
+ flex-direction:column;
+}
+.page.active{display:flex;animation:show .7s}
+@keyframes show{
+ from{opacity:0;transform:translateY(20px)}
+ to{opacity:1;transform:translateY(0)}
+}
+.card{
+ width:min(100%,470px);
+ padding:30px 22px;
+ background:#ffffffdf;
+ border:2px solid #ffc0da;
+ border-radius:28px;
+ box-shadow:0 10px 35px #d477a533;
+}
+h1{color:#d94e91;font-size:clamp(27px,7vw,39px)}
+h2{color:#dc6b9f}
+p{font-size:18px;line-height:1.8}
+button{
+ border:none;
+ border-radius:30px;
+ padding:14px 27px;
+ margin:9px;
+ font-size:17px;
+ background:#e879a9;
+ color:white;
+ font-weight:bold;
+ cursor:pointer;
+ box-shadow:0 5px 12px #d477a555;
+}
+button:hover{transform:scale(1.06)}
+.no{background:#a9a0a8}
+.big{font-size:85px}
+.heart{animation:beat 1s infinite}
+@keyframes beat{50%{transform:scale(1.2)}}
+.letter{
+ background:#fff7f1;
+ border:2px dashed #e8a1bd;
+ border-radius:18px;
+ padding:22px;
+ text-align:left;
+ line-height:2;
+ font-size:17px;
+}
+.flower{
+ position:fixed;
+ top:-40px;
+ pointer-events:none;
+ z-index:10;
+ animation:fall linear forwards;
+}
+@keyframes fall{
+ to{transform:translateY(110vh) rotate(720deg);opacity:0}
+}
+.gift{animation:bounce 1.5s infinite}
+@keyframes bounce{50%{transform:translateY(-12px)}}
+</style>
+</head>
+<body>
+
+<!-- PAGE 1 -->
+<section class="page active" id="p0">
+<div class="card">
+<div class="big">🧸</div>
+<div class="big heart">❤️</div>
+<h1>I'm Sorry Jannnnnnnn!</h1>
+<h2>Made by your boyy ASIF 🥺</h2>
+<p>Hiiii my cutee jannnnnn!</p>
+<p>I made something special just for youuu.</p>
+<p>Please open my little world of apologies! 🌸</p>
+<button onclick="go(1)">Open My Heart 💗</button>
+</div>
+</section>
+
+<!-- PAGE 2 -->
+<section class="page" id="p1">
+<div class="card">
+<div class="big">🥺💗</div>
+<h1>Sorry Jannnnn!</h1>
+<p>Can we talk for a moment?</p>
+<p>I have something special to tell youuu.</p>
+<button onclick="go(2)">Next ➜</button>
+</div>
+</section>
+
+<!-- PAGE 3 -->
+<section class="page" id="p2">
+<div class="card">
+<div class="big heart">💝</div>
+<h1>One Little Question!</h1>
+<p>Would you like to forgive me, jannnnnn?</p>
+<button onclick="go(3)">Yessss 💗</button>
+<button class="no" onclick="go(3)">No 🥺</button>
+<p>Whatever your answer, your feelings matter.</p>
+</div>
+</section>
+
+<!-- PAGE 4 -->
+<section class="page" id="p3">
+<div class="card">
+<div class="big">🧸🌹</div>
+<h1>My Cutest Jannnnnn!</h1>
+<p>Sending you a thousand flowers and the biggest huggg! 🫂</p>
+<div class="big">🌸🌷🌺💐🌷🌸</div>
+<h2>You are so special! 💗</h2>
+<p>This little sorry card is especially for youuu.</p>
+<button onclick="go(4)">Read My Letter 💌</button>
+</div>
+</section>
+
+<!-- PAGE 5 -->
+<section class="page" id="p4">
+<div class="card">
+<h1>💌 A Sorry Letter 💌</h1>
+<div class="letter">
+Dear my cutee jannnnnnnn, ❤️
+<br><br>
+I'm really, really sorry jannnnnn.
+<br><br>
+I know I made a mistake, and I genuinely feel bad about it. I never wanted to hurt you or make you sad.
+<br><br>
+Sorry jannnnnn! 🥺
+<br><br>
+I wouldn't make any other mistake next time. I promise I will learn from my mistakes and try my best to become better.
+<br><br>
+You are very special to me, and I hope one day you can forgive me.
+<br><br>
+Please always keep smiling, my cutee jannnnnn! 🌸
+<br><br>
+Your sincerely,
+<br>
+<b>Your boyyy ASIF ❤️</b>
+</div>
+<button onclick="go(5)">Next Surprise 🎁</button>
+</div>
+</section>
+
+<!-- PAGE 6 -->
+<section class="page" id="p5">
+<div class="card">
+<h1>A Little Gift For You!</h1>
+<div class="big gift">🎁</div>
+<p>Jannnnnn! I have a little surprise for youuu!</p>
+<button onclick="go(6)">Open Your Gift 💝</button>
+</div>
+</section>
+
+<!-- PAGE 7 -->
+<section class="page" id="p6">
+<div class="card">
+<h1>Surpriseeeee! 🥳</h1>
+<div class="big">🧸💗🌹</div>
+<h2>A Teddy For My Cutie!</h2>
+<p>This teddy is holding a heart just for youuu!</p>
+<div class="big">🧸❤️</div>
+<p>Sending you unlimited virtual hugs! 🫂</p>
+<button onclick="go(7)">Final Question ➜</button>
+</div>
+</section>
+
+<!-- PAGE 8 -->
+<section class="page" id="p7">
+<div class="card">
+<div class="big heart">💗</div>
+<h1>FINAL QUESTION!</h1>
+<h2>Q. Do you forgive ASIF?</h2>
+<p>Please answer honestly, jannnnnn.</p>
+<button onclick="yes()">YESSSSS! 💗</button>
+<button class="no" onclick="no()">NO 😔</button>
+</div>
+</section>
+
+<!-- PAGE 9 -->
+<section class="page" id="p8">
+<div class="card">
+<div class="big">😭😢🥺💔</div>
+<h1>Sorry Jannnnnnnn!</h1>
+<p>Please sorry jannnnnnnn!</p>
+<p>I understand if you need more time.</p>
+<p>I promise to learn from my mistakes.</p>
+<h2>Would you forgive me whenever you're ready?</h2>
+<button onclick="yes()">YES, I FORGIVE YOU 💗</button>
+<button class="no" onclick="stillNo()">NOT YET 🥺</button>
+<p id="sadText"></p>
+</div>
+</section>
+
+<!-- PAGE 10 -->
+<section class="page" id="p9">
+<div class="card">
+<div class="big">🥳🎉🥰🎊</div>
+<h1>THANK YOUUU SO MUCH!</h1>
+<h2>My Cutee Jannnnnn! ❤️</h2>
+<p>You made my heart smileeeee!</p>
+<p>Sending you unlimited love, hugs and happiness!</p>
+<div class="big">🫂💗🌸</div>
+<button onclick="go(10)">See Scorecard 🏆</button>
+</div>
+</section>
+
+<!-- PAGE 11 -->
+<section class="page" id="p10">
+<div class="card">
+<h1>💗 FORGIVENESS SCORECARD 💗</h1>
+<div class="big" id="resultEmoji">💝</div>
+<h2 id="resultTitle">Your Answer</h2>
+<p id="resultText"></p>
+<button onclick="share()">Share To Asif 📩</button>
+<button onclick="go(11)">Next 🌸</button>
+</div>
+</section>
+
+<!-- PAGE 12 -->
+<section class="page" id="p11">
+<div class="card">
+<div class="big">🌹🧸🌷💗</div>
+<h1>THANK YOUUUUU!</h1>
+<p>Thank you for visiting my little world.</p>
+<p>Whatever your answer, I'll respect your feelings.</p>
+<h2>BY YOUR BOYYY:</h2>
+<h1>ASIF ❤️</h1>
+<div class="big">🥰💐🫂</div>
+</div>
+</section>
+
+<script>
+let current=0;
+let answer="Not yet";
+
+function go(n){
+ document.getElementById("p"+current).classList.remove("active");
+ current=n;
+ document.getElementById("p"+current).classList.add("active");
+ window.scrollTo(0,0);
+}
+
+function yes(){
+ answer="Yes! Forgiven 💗";
+ document.getElementById("resultEmoji").textContent="🥳🎉🥰";
+ document.getElementById("resultTitle").textContent="FORGIVEN! 💗";
+ document.getElementById("resultText").textContent=
+ "Thank you so much! Asif is sending you unlimited hugs and happiness! 🫂";
+ go(9);
+ partyRain();
+}
+
+function no(){
+ answer="Not yet";
+ go(8);
+ sadRain();
+}
+
+function stillNo(){
+ answer="Not yet";
+ document.getElementById("sadText").textContent=
+ "That's okay, jannnn. Take all the time you need. ❤️";
+ sadRain();
+}
+
+function partyRain(){
+ for(let i=0;i<50;i++){
+  let e=document.createElement("div");
+  e.className="flower";
+  e.textContent=["🎉","💗","🥳","🌸","🎊"][Math.floor(Math.random()*5)];
+  e.style.left=Math.random()*100+"vw";
+  e.style.animationDuration=(3+Math.random()*4)+"s";
+  document.body.appendChild(e);
+  setTimeout(()=>e.remove(),7500);
+ }
+}
+
+function sadRain(){
+ for(let i=0;i<40;i++){
+  let e=document.createElement("div");
+  e.className="flower";
+  e.textContent=["😭","😢","🥺","💔"][Math.floor(Math.random()*4)];
+  e.style.left=Math.random()*100+"vw";
+  e.style.animationDuration=(3+Math.random()*4)+"s";
+  document.body.appendChild(e);
+  setTimeout(()=>e.remove(),7500);
+ }
+}
+
+function share(){
+ let msg="Asif! 💗 My answer is: "+answer+
+ ". Thank you for your little sorry website! 🌸";
+ if(navigator.share){
+  navigator.share({title:"My Answer For Asif",text:msg})
+  .catch(()=>copy(msg));
+ }else{copy(msg)}
+}
+
+function copy(msg){
+ if(navigator.clipboard){
+  navigator.clipboard.writeText(msg)
+  .then(()=>alert("Copied! Send it to Asif 💗"))
+  .catch(()=>alert(msg));
+ }else{alert(msg)}
+}
+
+// Falling flowers throughout the website
+setInterval(()=>{
+ let e=document.createElement("div");
+ e.className="flower";
+ e.textContent=["🌸","🌷","🌺","💮","💕","🌼"][Math.floor(Math.random()*6)];
+ e.style.left=Math.random()*100+"vw";
+ e.style.animationDuration=(5+Math.random()*5)+"s";
+ e.style.fontSize=(18+Math.random()*17)+"px";
+ document.body.appendChild(e);
+ setTimeout(()=>e.remove(),10000);
+},450);
+</script>
+</body>
+</html>
